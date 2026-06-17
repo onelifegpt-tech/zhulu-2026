@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 日月潭逐路船騎｜1 Lake, 3 Ways, 10K Challenge</title>
+<meta name="description" content="2026 日月潭逐路船騎 — 跑步、立槳、單車，三種零碳排運動，10K 挑戰。2026/11/7 向山遊客服務中心。">
+<style>
+  :root{
+    --lake:#0d5c63;        /* 潭水深青 */
+    --lake-2:#107c8b;
+    --teal:#14b8a6;
+    --sun:#f4a259;         /* 日出橙 */
+    --sun-2:#e76f51;       /* 夕陽紅 */
+    --gold:#f6c453;
+    --hill:#2a7f62;        /* 山林綠 */
+    --ink:#11272b;
+    --ink-soft:#3d5358;
+    --paper:#f7f5ef;
+    --card:#ffffff;
+    --line:#e3ddd0;
+    --radius:18px;
+    --shadow:0 12px 36px rgba(13,92,99,.12);
+    --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+    color:var(--ink);background:var(--paper);line-height:1.7;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+  .eyebrow{letter-spacing:.28em;font-size:.78rem;font-weight:700;text-transform:uppercase}
+
+  /* NAV */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(247,245,239,.86);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
+  .brand{font-weight:800;color:var(--lake);font-size:1.05rem;letter-spacing:.02em}
+  .brand span{color:var(--sun-2)}
+  .navlinks{display:flex;gap:26px;font-size:.92rem;font-weight:500}
+  .navlinks a{color:var(--ink-soft)}
+  .navlinks a:hover{color:var(--lake)}
+  .btn{display:inline-block;font-weight:700;border-radius:999px;padding:11px 24px;
+    background:linear-gradient(120deg,var(--sun),var(--sun-2));color:#fff;
+    box-shadow:0 8px 20px rgba(231,111,81,.35);transition:transform .15s,box-shadow .15s}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(231,111,81,.45)}
+  .btn.ghost{background:transparent;color:var(--lake);box-shadow:none;border:1.5px solid var(--lake)}
+  .btn.lg{padding:15px 38px;font-size:1.05rem}
+  @media(max-width:760px){.navlinks{display:none}}
+
+  /* HERO */
+  .hero{position:relative;overflow:hidden;color:#fff;
+    background:
+      radial-gradient(1200px 500px at 80% -10%,rgba(246,196,83,.55),transparent 60%),
+      linear-gradient(160deg,var(--lake) 0%,var(--lake-2) 55%,var(--hill) 130%);}
+  .hero::after{content:"";position:absolute;inset:auto 0 -2px 0;height:90px;
+    background:linear-gradient(transparent,rgba(247,245,239,.0)),var(--paper);
+    -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90'><path d='M0 60 Q360 0 720 40 T1440 30 V90 H0 Z' fill='black'/></svg>") bottom/100% 100% no-repeat;
+    mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 90'><path d='M0 60 Q360 0 720 40 T1440 30 V90 H0 Z' fill='black'/></svg>") bottom/100% 100% no-repeat;}
+  .hero .wrap{position:relative;z-index:2;padding:78px 22px 120px;text-align:center}
+  .hero .tag{color:var(--gold)}
+  .hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:900;letter-spacing:.04em;margin:14px 0 6px;
+    text-shadow:0 4px 24px rgba(0,0,0,.18)}
+  .hero .sub{font-size:clamp(1rem,2.4vw,1.45rem);font-weight:600;color:#eafffb;letter-spacing:.06em}
+  .hero .meta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:26px 0 30px}
+  .chip{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+    padding:9px 18px;border-radius:999px;font-weight:600;font-size:.96rem}
+  .hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+
+  /* SECTION */
+  section{padding:64px 0}
+  .sec-head{text-align:center;max-width:680px;margin:0 auto 42px}
+  .sec-head .eyebrow{color:var(--sun-2)}
+  .sec-head h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:800;color:var(--lake);margin:8px 0}
+  .sec-head p{color:var(--ink-soft)}
+
+  /* CONCEPT */
+  .concept{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .ccard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 24px;box-shadow:var(--shadow)}
+  .ccard .n{font-size:2.1rem;font-weight:900;color:var(--sun);line-height:1}
+  .ccard h3{margin:10px 0 6px;color:var(--lake);font-size:1.2rem}
+  .ccard p{color:var(--ink-soft);font-size:.96rem}
+
+  /* SEGMENTS */
+  .segs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .seg{position:relative;border-radius:var(--radius);overflow:hidden;color:#fff;padding:30px 26px;
+    min-height:210px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:var(--shadow)}
+  .seg.run{background:linear-gradient(150deg,#e76f51,#f4a259)}
+  .seg.sup{background:linear-gradient(150deg,#107c8b,#14b8a6)}
+  .seg.bike{background:linear-gradient(150deg,#2a7f62,#6cbf6b)}
+  .seg .ico{position:absolute;top:18px;right:20px;font-size:2.4rem;opacity:.9}
+  .seg .label{font-size:.82rem;letter-spacing:.25em;font-weight:700;opacity:.9}
+  .seg h3{font-size:1.7rem;font-weight:900;margin:4px 0}
+  .seg .dist{font-size:1.05rem;font-weight:700}
+  .seg .route{font-size:.9rem;opacity:.92;margin-top:6px}
+  .total{text-align:center;margin-top:22px;font-size:1.1rem;color:var(--lake-2);font-weight:700}
+
+  /* TIMELINE */
+  .timeline{max-width:760px;margin:0 auto;position:relative;padding-left:30px}
+  .timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:3px;
+    background:linear-gradient(var(--teal),var(--sun))}
+  .tl{position:relative;padding:0 0 26px 22px}
+  .tl::before{content:"";position:absolute;left:-25px;top:4px;width:15px;height:15px;border-radius:50%;
+    background:var(--sun);border:3px solid var(--paper);box-shadow:0 0 0 2px var(--sun)}
+  .tl .t{font-weight:800;color:var(--lake)}
+  .tl .a{font-weight:700;margin:0 0 2px}
+  .tl .d{color:var(--ink-soft);font-size:.92rem}
+
+  /* PRICING */
+  .price{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+  .pcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px 24px;display:flex;flex-direction:column;box-shadow:var(--shadow);position:relative}
+  .pcard.feat{border:2px solid var(--sun);transform:scale(1.02)}
+  .pcard .ribbon{position:absolute;top:-12px;left:50%;transform:translateX(-50%);
+    background:var(--sun-2);color:#fff;font-size:.78rem;font-weight:700;padding:4px 14px;border-radius:999px}
+  .pcard h3{color:var(--lake);font-size:1.15rem}
+  .pcard .amt{font-size:2.2rem;font-weight:900;color:var(--ink);margin:8px 0}
+  .pcard .amt small{font-size:1rem;font-weight:600;color:var(--ink-soft)}
+  .pcard ul{list-style:none;margin:10px 0 18px;font-size:.92rem;color:var(--ink-soft)}
+  .pcard li{padding:5px 0 5px 22px;position:relative}
+  .pcard li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+  .pcard .btn{margin-top:auto;text-align:center}
+  .promo{margin-top:24px;text-align:center;background:#fff6e6;border:1px dashed var(--gold);
+    border-radius:14px;padding:16px;color:#8a5a12;font-weight:600}
+
+  /* INFO GRID */
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;box-shadow:var(--shadow)}
+  .panel h3{color:var(--lake);margin-bottom:10px;font-size:1.18rem}
+  .panel ul{margin-left:18px}
+  .panel li{margin:6px 0;color:var(--ink-soft)}
+
+  /* ORGS */
+  .orgs{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px;box-shadow:var(--shadow)}
+  .orgrow{display:flex;gap:14px;padding:10px 0;border-bottom:1px dashed var(--line);flex-wrap:wrap}
+  .orgrow:last-child{border-bottom:none}
+  .orgrow .k{min-width:90px;font-weight:700;color:var(--sun-2)}
+  .orgrow .v{color:var(--ink-soft);flex:1}
+
+  /* CTA band */
+  .band{background:linear-gradient(120deg,var(--lake),var(--hill));color:#fff;text-align:center;border-radius:24px;
+    padding:48px 26px;box-shadow:var(--shadow)}
+  .band h2{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:900;margin-bottom:8px}
+  .band p{opacity:.92;margin-bottom:22px}
+
+  footer{background:var(--ink);color:#cfe0e2;padding:34px 0;font-size:.9rem}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  .note{font-size:.8rem;color:#8fa6a9}
+
+  /* HIGHLIGHTS */
+  .hls{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .hl{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 26px 24px;box-shadow:var(--shadow);display:flex;gap:18px;align-items:flex-start}
+  .hl .badge{flex:0 0 auto;width:58px;height:58px;border-radius:16px;display:flex;
+    align-items:center;justify-content:center;font-weight:900;font-size:1.5rem;color:#fff}
+  .hl.h1 .badge{background:linear-gradient(140deg,var(--hill),#6cbf6b)}
+  .hl.h2 .badge{background:linear-gradient(140deg,var(--sun2),var(--gold))}
+  .hl.h3 .badge{background:linear-gradient(140deg,var(--lake-2),var(--teal))}
+  .hl.h4 .badge{background:linear-gradient(140deg,var(--sun-2),var(--sun))}
+  .hl .htitle{font-size:1.18rem;font-weight:800;color:var(--lake);margin-bottom:4px}
+  .hl .tag2{font-size:.74rem;font-weight:700;letter-spacing:.12em;color:var(--sun-2);display:block;margin-bottom:2px}
+  .hl ul{list-style:none;margin-top:6px}
+  .hl li{position:relative;padding-left:16px;color:var(--ink-soft);font-size:.94rem;margin:3px 0}
+  .hl li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--teal)}
+  .hl a{color:var(--lake-2);text-decoration:underline;font-size:.86rem}
+
+  @media(max-width:860px){
+    .concept,.segs,.price,.grid2,.hls{grid-template-columns:1fr}
+    .pcard.feat{transform:none}
+    .navlinks{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap">
+    <div class="brand">逐路船騎 <span>2026</span></div>
+    <nav class="navlinks">
+      <a href="#about">活動介紹</a>
+      <a href="#segments">賽事內容</a>
+      <a href="#highlights">活動亮點</a>
+      <a href="#schedule">活動流程</a>
+      <a href="#price">報名費用</a>
+      <a href="#rules">報名須知</a>
+    </nav>
+    <a href="#register" class="btn">立即報名</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="eyebrow tag">SUN MOON LAKE · CHIASING LEGEND</div>
+    <h1>2026 日月潭逐路船騎</h1>
+    <div class="sub">1 Lake ， 3 Ways ， 10 Km Challenge</div>
+    <div class="meta">
+      <span class="chip">📅 2026.11.7（六）</span>
+      <span class="chip">📍 向山遊客服務中心</span>
+      <span class="chip">🏃 跑步 · 立槳 · 單車</span>
+      <span class="chip">🌱 零碳排運動</span>
+    </div>
+    <div class="cta">
+      <a href="#register" class="btn lg">立即報名</a>
+      <a href="#about" class="btn lg ghost" style="color:#fff;border-color:#fff">了解更多</a>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">ABOUT</div>
+      <h2>一座潭，三種方式，認識日月潭</h2>
+      <p>以類三鐵的形式，串連跑步、立槳與單車三種零碳排運動，從陸路到水路，感受人與自然的平衡互動。</p>
+    </div>
+    <div class="concept">
+      <div class="ccard">
+        <div class="n">3</div>
+        <h3>三種平衡的運動</h3>
+        <p>跑步、立槳、單車——從陸路到水路，感受與自然的平衡互動。</p>
+      </div>
+      <div class="ccard">
+        <div class="n">3</div>
+        <h3>三個貼近潭的視角</h3>
+        <p>尋邵族的路、認識潭的故事、認識人與自己、人與大地。</p>
+      </div>
+      <div class="ccard">
+        <div class="n">∞</div>
+        <h3>過去・現在・未來</h3>
+        <p>因閱讀過去、參與現在，找到未來前進的方向。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEGMENTS -->
+<section id="segments" style="background:#eef6f4">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">3 WAYS · 10KM</div>
+      <h2>賽事內容</h2>
+      <p>三段接力、共 10 公里，一次體驗日月潭的陸路與水路。</p>
+    </div>
+    <div class="segs">
+      <div class="seg run">
+        <div class="ico">🏃</div>
+        <div class="label">逐 · 路 RUN</div>
+        <h3>跑步</h3>
+        <div class="dist">3.5 km</div>
+        <div class="route">向山遊客中心 → 看見拉魯（折返）→ 月牙灣</div>
+      </div>
+      <div class="seg sup">
+        <div class="ico">🏄</div>
+        <div class="label">逐 · 船 SUP</div>
+        <h3>立槳</h3>
+        <div class="dist">3 km</div>
+        <div class="route">月牙灣 → 水社／北旦碼頭</div>
+      </div>
+      <div class="seg bike">
+        <div class="ico">🚴</div>
+        <div class="label">逐 · 騎 BIKE</div>
+        <h3>單車</h3>
+        <div class="dist">3.5 km</div>
+        <div class="route">水社 → 向山遊客服務中心</div>
+      </div>
+    </div>
+    <div class="total">總挑戰距離 ＝ 10 公里　｜　同場加映：逐鹿豐收市集 @向山</div>
+  </div>
+</section>
+
+<!-- HIGHLIGHTS -->
+<section id="highlights">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">HIGHLIGHTS · 完賽好禮</div>
+      <h2>四大亮點，完賽帶走獨一無二</h2>
+      <p>不只是挑戰，更把日月潭的永續精神與在地工藝帶回家。</p>
+    </div>
+    <div class="hls">
+      <div class="hl h1">
+        <div class="badge">1</div>
+        <div>
+          <span class="tag2">永續同行・日月共好</span>
+          <div class="htitle">一個活動，三種體驗</div>
+          <ul>
+            <li>運動新型態「類三鐵」：3.5K RUN／3K SUP／3.5K BIKE</li>
+            <li>戶外運動 × 在地文化 × 自我挑戰</li>
+            <li>勇敢逐鹿、再現傳奇</li>
+          </ul>
+        </div>
+      </div>
+      <div class="hl h2">
+        <div class="badge">2</div>
+        <div>
+          <span class="tag2">完賽獎牌</span>
+          <div class="htitle">獨一無二・環保獎牌</div>
+          <ul>
+            <li>由廢棄單車輪胎皮、立槳板再製而成</li>
+            <li>台灣回收、台灣製造</li>
+            <li>每一面都不一樣，沒有重複</li>
+          </ul>
+        </div>
+      </div>
+      <div class="hl h3">
+        <div class="badge">3</div>
+        <div>
+          <span class="tag2">完賽服裝</span>
+          <div class="htitle">圖騰風・勇士服</div>
+          <ul>
+            <li>邵族圖騰風格設計</li>
+            <li>吸濕排汗機能材質</li>
+            <li>逐夢的勇士們，去追吧！</li>
+          </ul>
+        </div>
+      </div>
+      <div class="hl h4">
+        <div class="badge">4</div>
+        <div>
+          <span class="tag2">完賽好禮</span>
+          <div class="htitle">『逐』勇士防潑水小籃包</div>
+          <ul>
+            <li>防潑水材質，水陸活動好搭配</li>
+            <li>專屬「逐」字設計</li>
+            <li>實用收納、賽後日常也能用</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section id="schedule">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">SCHEDULE</div>
+      <h2>活動日主流程</h2>
+      <p>2026 年 11 月 7 日（六）· 向山遊客服務中心</p>
+    </div>
+    <div class="timeline">
+      <div class="tl"><span class="t">06:30 – 08:00</span><div class="a">獵人報到</div><div class="d">最後報到時間 08:30</div></div>
+      <div class="tl"><span class="t">08:00</span><div class="a">鳴槍出發</div><div class="d">領跑團帶隊出發</div></div>
+      <div class="tl"><span class="t">08:00 – 09:30</span><div class="a">逐 · 路 RUN（跑步 3.5km）</div><div class="d">路隊撤收 10:00</div></div>
+      <div class="tl"><span class="t">09:30 – 11:00</span><div class="a">逐 · 船 SUP（立槳 3km）</div><div class="d">水隊撤收 12:00</div></div>
+      <div class="tl"><span class="t">11:00 – 12:00</span><div class="a">逐 · 騎 BIKE（單車 3.5km）</div><div class="d">騎隊撤收 13:00、完賽領物</div></div>
+      <div class="tl"><span class="t">10:00 – 14:00</span><div class="a">逐鹿豐收市集</div><div class="d">@向山遊客服務中心（14:00 主會場撤收）</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="price" style="background:#eef6f4">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">REGISTRATION</div>
+      <h2>報名組別與費用</h2>
+      <p>本活動需 <b>2 人以上</b>報名參加（2–10 人；超過 10 人請加官方 LINE 洽詢）。</p>
+    </div>
+    <div class="price">
+      <div class="pcard">
+        <h3>一般組｜1 人 1 板</h3>
+        <div class="amt">NT$3,980 <small>/ 人</small></div>
+        <ul>
+          <li>單人一板，完整參與三項挑戰</li>
+          <li>含完賽物資與市集體驗</li>
+          <li>適合 18–79 歲身心健康民眾</li>
+        </ul>
+        <a href="#register" class="btn">選擇此組</a>
+      </div>
+      <div class="pcard feat">
+        <div class="ribbon">親子推薦</div>
+        <h3>一般組｜1 大 1 小</h3>
+        <div class="amt">NT$5,980 <small>/ 組</small></div>
+        <ul>
+          <li>大人＋小孩兩人共板參加</li>
+          <li>小孩年齡 3 歲以上～11 歲以下（含）</li>
+          <li>親子同樂、共創回憶</li>
+        </ul>
+        <a href="#register" class="btn">選擇此組</a>
+      </div>
+      <div class="pcard">
+        <h3>團體龍舟組</h3>
+        <div class="amt">NT$3,580 <small>/ 人</small></div>
+        <ul>
+          <li>6 人龍舟板，揪團一起划</li>
+          <li>適合企業、社團、好友團報</li>
+          <li>熱血團隊氛圍</li>
+        </ul>
+        <a href="#register" class="btn">選擇此組</a>
+      </div>
+    </div>
+    <div class="promo">
+      🎁 早鳥優惠（8 月中～9 月初）　｜　🤝 10 人團報 9 折　｜　📣 網紅優惠碼
+    </div>
+  </div>
+</section>
+
+<!-- RULES -->
+<section id="rules">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">GOOD TO KNOW</div>
+      <h2>報名須知</h2>
+    </div>
+    <div class="grid2">
+      <div class="panel">
+        <h3>參加資格</h3>
+        <ul>
+          <li>需 2 人以上報名（2–10 人，超過 10 人請加官方 LINE 詢問）。</li>
+          <li>一般組參加年齡 18–79 歲。</li>
+          <li>18 歲以下需家長簽署同意書。</li>
+          <li>11 歲以下（含）需家長陪同，建議共板參加以確保安全。</li>
+          <li>參賽者須身心健康，並具備基本 SUP、單車操作能力。</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>共板規範</h3>
+        <ul>
+          <li>僅允許大人、小孩兩人共板。</li>
+          <li>11 歲以下（含）孩童如無法獨立划行，需與家長共板。</li>
+          <li>11 歲以下（含）孩童若自行單獨划行，建議家長全程陪同。</li>
+        </ul>
+        <h3 style="margin-top:18px">安全與責任</h3>
+        <ul>
+          <li>活動依相關安全規範執行，參加者仍需對自身健康與安全負責。</li>
+          <li>報名前請自行評估健康狀況，如有疑問請洽官方 LINE。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORGANIZERS -->
+<section style="background:#eef6f4">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">PARTNERS</div>
+      <h2>指導・主辦・協辦單位</h2>
+    </div>
+    <div class="orgs">
+      <div class="orgrow"><div class="k">指導單位</div><div class="v">交通部觀光署日月潭國家風景區管理處</div></div>
+      <div class="orgrow"><div class="k">主辦單位</div><div class="v" style="color:#9aa6a8">（待定）</div></div>
+      <div class="orgrow"><div class="k">承辦單位</div><div class="v">日月潭戶外運動專家有限公司</div></div>
+      <div class="orgrow"><div class="k">協辦單位</div><div class="v">解鎖戶外工作室、順騎自然有限公司、行舟戶外、樂晴 SUP、盟哥 SUP、幸福日月潭、畢瓦克、水協、覺代風滑</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- REGISTER CTA -->
+<section id="register">
+  <div class="wrap">
+    <div class="band">
+      <div class="eyebrow" style="color:var(--gold)">JOIN US</div>
+      <h2>準備好一起逐路、逐船、逐騎了嗎？</h2>
+      <p>2026.11.7（六）｜ 向山遊客服務中心 ｜ 1 Lake, 3 Ways, 10K Challenge</p>
+      <!-- TODO：報名連結待提供，先以佔位 # 連結 -->
+      <a href="#" class="btn lg" id="register-btn">前往線上報名（連結待提供）</a>
+      <p class="note" style="margin-top:14px">＊ 線上報名連結確認後將更新於此按鈕。</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="brand" style="color:#fff">2026 日月潭逐路船騎</div>
+      <div class="note">承辦：日月潭戶外運動專家有限公司　｜　指導：日月潭國家風景區管理處</div>
+    </div>
+    <div class="note">© 2026 逐鹿傳奇 · 本頁為活動報名設計稿，實際資訊以官方公告為準。</div>
+  </div>
+</footer>
+
+</body>
+</html>
